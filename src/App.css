@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400;1,800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+#root {
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  background-color: hsl(0, 0%, 86%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 600px;
+  height: 450px;
+  padding: 50px;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 30px;
+  border-bottom-right-radius: 150px;
+}
+
+form {
+  position: relative;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  text-align: left;
+  padding-bottom: 25px;
+  border-bottom: 2px solid hsl(0, 1%, 86%);
+}
+form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+form label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: hsl(0, 1%, 44%);
+}
+form input {
+  width: 100px;
+  /* height: 50px; */
+  outline: none;
+  border: 1px solid hsl(0, 1%, 86%);
+  border-radius: 5px;
+  font-size: 32px;
+  padding-left: 10px;
+  font-weight: 700;
+}
+form input:focus {
+  border: 1px solid hsl(259, 100%, 65%);
+}
+form input::placeholder {
+  font-size: 24px;
+  font-weight: 700;
+  color: hsl(0, 1%, 44%);
+}
+form button {
+  position: absolute;
+  bottom: -32px;
+  right: 0;
+  width: 65px;
+  height: 65px;
+  padding: 5px;
+  border-radius: 50%;
+  border: none;
+  background-color: hsl(259, 100%, 65%);
+  cursor: pointer;
+}
+form button:hover {
+  background-color: hsl(0, 0%, 8%);
+}
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+
+.error-message {
+  color: hsl(0, 100%, 67%);
+  font-size: 10px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+.error {
+  border: 1px solid hsl(0, 100%, 67%);
+}
+
+/* Output view */
+.output {
+  color: hsl(0, 0%, 8%);
+  padding-block: 10px;
+  font-size: 60px;
+  font-weight: 800;
+  font-style: italic;
+  text-align: left;
+}
+.output span {
+  margin-right: 5px;
+  color: hsl(259, 100%, 65%);
+}
